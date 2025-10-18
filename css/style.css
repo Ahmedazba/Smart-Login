@@ -1,0 +1,8 @@
+body {
+  background-color: #042e55;
+}
+
+p a:hover{
+    color: #fff !important;
+    text-decoration: underline !important;
+}

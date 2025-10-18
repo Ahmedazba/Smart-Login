@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sing-Up</title>
+    <!-- icon -->
+    <link rel="shortcut icon" href="../img/login.png" type="image/x-icon">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="../css/all.min.css">
+    <!-- style -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+
+    <section>
+        <div class="container my-5">
+            <div class="row">
+                <div class="offset-md-3 col-md-6 text-center ">
+                    <h1 class="text-white-50 fst-italic fw-bolder mb-4">Get Started With your new account</h1>
+                    <form action="" class="">
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control" id="inputSignName" placeholder="name@example.com" oninput="change()">
+                            <label for="inputSignName"><i class="fa fa-user-astronaut"></i> Enter Your Name</label>
+                        </div>
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control" id="inputSignEmail" placeholder="name@example.com" oninput="change()">
+                            <label for="inputSignEmail"><i class="fa fa-envelopes-bulk"></i> Enter Your Email</label>
+                        </div>
+                        <div class="form-floating">
+                            <input type="password" class="form-control" id="inputSignPassword" placeholder="Password" oninput="change()">
+                            <label for="inputSignPassword"><i class="fa fa-user-lock"></i> Enter Your Password</label>
+                        </div>
+                        <button onclick="signUp()" class="btn btn-outline-info w-100 my-4">Sing-Up</button>
+                        <span id="exist"></span>
+                        <p class="mx-auto text-light">Dont't have an account? <a href="../index.html" class="text-decoration-none text-black">Sign-In</a></p>
+                        
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/all.min.js"></script>
+    <script src="../js/index.js"></script>
+</body>
+
+</html>
